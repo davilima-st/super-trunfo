@@ -1,2 +1,2 @@
-# super-trunfo
-Projeto em que aprendo a usar a linguagem  C , criando um "mini" Super Trunfo
+#Super Trunfo
+Criando um "mini" Super Trunfo em C
